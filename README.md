@@ -2,7 +2,7 @@
 
 Code and data for:
 
-> Melek, N., Melek, M., Güvercin, M. *Exchange Rate Pass-Through in Used Vehicle Pricing: A Temporal Machine Learning Framework with Repeated Cross-Sectional Evidence from Turkey.* Applied Soft Computing (under review).
+> Melek, N., Melek, M., Güvercin, M. *Exchange Rate Pass-Through in Used Vehicle Pricing: A Temporal Machine Learning Framework with Repeated Cross-Sectional Evidence from Turkey.* Manuscript under review.
 
 The repository reproduces every table and figure of the paper and of its supplementary material from the two source datasets. Models are trained on June 2025 listings and evaluated on December 2025 listings; prices are deflated by an external reference (USD/TRY, EUR/TRY, CPI, raw TL, gold) before modelling.
 
